@@ -1,0 +1,6 @@
+Source: UCI Machine Learning Repository, Steel Plates Faults (id 198).
+URL: https://archive.ics.uci.edu/dataset/198/steel+plates+faults
+Citation: Buscema, M., Terzi, S., & Tastle, W. (2010). Steel Plates Faults [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5J88N
+License: Public (UCI). 1941 instances, 27 features, 7 fault types.
+Rows in sample: 120 (first 120 rows of Faults.NNA, converted to CSV with the 34 column names from Faults27x7_var).
+The plant, the supplier quality process, and every revenue figure are a simulation. No real client is named.
