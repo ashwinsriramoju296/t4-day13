@@ -1,0 +1,6 @@
+Source: UCI Machine Learning Repository, AI4I 2020 Predictive Maintenance Dataset (id 601).
+URL: https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
+Citation: Matzka, S. (2020). Explainable Artificial Intelligence for Predictive Maintenance Applications. Third International Conference on Artificial Intelligence for Industries (AI4I), 2020, pp. 69-74. doi:10.1109/AI4I49448.2020.00023
+License: CC BY 4.0
+Rows in sample: 120 (first 120 rows of ai4i2020.csv). All values are real rows from the published dataset.
+The clinic/plant, the country rollout, and every revenue figure are a simulation. No real client is named.
