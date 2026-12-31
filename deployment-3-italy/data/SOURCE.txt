@@ -1,0 +1,6 @@
+Source: UCI Machine Learning Repository, Online Retail (id 352).
+URL: https://archive.ics.uci.edu/dataset/352/online+retail
+Citation: Chen, D. (2015). Online Retail [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33
+License: CC BY 4.0. 541,909 line items, 8 columns, 1 Dec 2010 to 9 Dec 2011.
+Rows in sample: 120 line items with Country = Italy (first 120 of 803 Italy rows).
+The luxury brand, the demand forecast product, and every revenue figure are a simulation. No real client is named.
